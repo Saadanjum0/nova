@@ -1,48 +1,44 @@
-// Mock data with personality and authenticity
-// No corporate BS - just real talk about what our AI actually does
+// Professional data structure for NOVA AI
+// Clean, focused content for business presentation
 
 export const services = [
   {
     id: 1,
-    title: "Social Media Automation",
-    description: "Your posts, perfectly timed. Your engagement, actually engaging. Your sanity, intact. Stop wrestling with social media chaos.",
+    title: "Social Media Management",
+    description: "Automated posting, engagement, and analytics that drive measurable results.",
+    shortDescription: "Automated posting, engagement, and analytics",
     features: [
-      "Content that doesn't sound like a robot wrote it",
-      "Posts at 3am when your audience is actually awake", 
-      "Engagement monitoring that catches every mention",
-      "Analytics that actually make sense (not just vanity metrics)"
+      "Intelligent content creation and scheduling",
+      "Real-time engagement monitoring and response", 
+      "Performance analytics and optimization",
+      "Multi-platform management dashboard"
     ],
     icon: "📱",
     stats: "127% average engagement increase",
-    demo: "Watch our AI create a week's worth of content in 12 minutes"
+    metrics: {
+      engagement: "127%",
+      timesSaved: "15 hours/week",
+      platforms: "5+"
+    }
   },
   {
     id: 2,
-    title: "AI Voice Agents (Inbound)",
-    description: "Phone calls that convert leads while you're having lunch. Inbound support that never gets cranky, even on Mondays.",
+    title: "AI Voice Agents",
+    description: "24/7 customer service and lead qualification with natural conversation flow.",
+    shortDescription: "24/7 customer service and lead qualification",
     features: [
-      "Conversations so natural, customers ask for the AI's name",
-      "24/7 availability (no sick days, no vacation requests)",
-      "Lead qualification that actually qualifies leads",
-      "Supports 12 languages (including frustrated customer)"
+      "Natural language processing and conversation",
+      "Intelligent call routing and escalation",
+      "CRM integration and data synchronization",
+      "Multi-language support and customization"
     ],
     icon: "🎙️",
-    stats: "2,847 calls handled last week",
-    demo: "Listen to a 5-minute call that closed a $10K deal"
-  },
-  {
-    id: 3,
-    title: "AI Voice Agents (Outbound)", 
-    description: "Proactive AI that makes calls for sales and follow-ups. Like having a sales team that never needs coffee breaks.",
-    features: [
-      "Sales calls that don't sound like telemarketing spam",
-      "Follow-ups that actually follow up (imagine that)",
-      "Calendar booking without the back-and-forth email dance",
-      "CRM updates that happen automatically (finally)"
-    ],
-    icon: "📞",
-    stats: "68% appointment booking rate",
-    demo: "Hear how we booked 47 demos in one afternoon"
+    stats: "2,847 calls handled weekly",
+    metrics: {
+      availability: "24/7",
+      satisfaction: "95%",
+      responseTime: "0.3s"
+    }
   }
 ];
 
@@ -51,42 +47,77 @@ export const testimonials = [
     id: 1,
     name: "Sarah Chen",
     title: "CEO, TechFlow",
-    content: "Our engagement went from 'crickets chirping' to 'holy crap, where did all these leads come from?' in 3 months. NOVA's AI doesn't just post content—it creates conversations.",
+    content: "NOVA AI transformed our social media presence with measurable results. Our engagement increased 400% in three months.",
     avatar: "SC",
     company: "B2B SaaS, 50 employees",
-    result: "400% engagement increase, 156 qualified leads"
+    result: "400% engagement increase"
   },
   {
     id: 2,  
     name: "Marcus Rodriguez",
     title: "Marketing Director, GrowthLab",
-    content: "I was skeptical about AI customer service until our AI agent handled 80% of our support tickets better than our human team. Don't tell them I said that.",
+    content: "Their AI agents handle 80% of our customer inquiries with higher satisfaction rates than our previous human-only approach.",
     avatar: "MR", 
     company: "Digital Agency, 25 employees",
-    result: "80% ticket reduction, 95% customer satisfaction"
+    result: "80% automation rate"
   },
   {
     id: 3,
     name: "Emily Watson", 
     title: "Founder, StartupX",
-    content: "Their outbound AI booked more qualified meetings in one week than our entire sales team did in a month. I'm either impressed or terrified. Maybe both.",
+    content: "The outbound voice agents generated more qualified leads in one month than our entire sales team achieved previously.",
     avatar: "EW",
     company: "Early-stage startup",
-    result: "47 demos booked, $250K pipeline created"
+    result: "$250K pipeline created"
   }
 ];
 
-export const conversationFlows = {
-  inbound: [
-    { speaker: "customer", text: "Hi, I'm interested in your pricing plans" },
-    { speaker: "ai", text: "Great! I'd love to help you find the perfect plan. Can you tell me a bit about your team size and main goals?" },
-    { speaker: "customer", text: "We're a 20-person marketing agency looking to streamline our social media processes" },
-    { speaker: "ai", text: "Perfect! For agencies your size, most clients see immediate ROI with our Professional plan. It handles content creation, scheduling, and client reporting. Would you like me to show you exactly how it works for agencies like yours?" }
-  ],
-  outbound: [
-    { speaker: "ai", text: "Hi Sarah, this is Nova from NOVA AI. I noticed your company just raised Series A - congratulations! I have a 2-minute solution that could save your team 15 hours per week on social media. Worth a quick chat?" },
-    { speaker: "prospect", text: "Actually yes, we're drowning in content creation. What's your solution?" },
-    { speaker: "ai", text: "I figured! Most Series A companies hit this exact problem. Our AI handles everything from content strategy to posting, plus it learns your brand voice. Your team gets their time back, your metrics improve. I can show you exactly how in 15 minutes - what does your Tuesday look like?" }
+export const team = [
+  {
+    id: 1,
+    name: "Alex Thompson",
+    role: "CEO & Co-Founder",
+    bio: "Former VP of AI at Google, leading NOVA's vision for intelligent business automation.",
+    image: "AT",
+    linkedin: "#"
+  },
+  {
+    id: 2,
+    name: "Dr. Maria Santos",
+    role: "CTO & Co-Founder", 
+    bio: "PhD in Machine Learning from MIT, architecting our core AI systems and infrastructure.",
+    image: "MS",
+    linkedin: "#"
+  },
+  {
+    id: 3,
+    name: "David Kim",
+    role: "Head of Product",
+    bio: "Former Product Lead at Salesforce, designing intuitive AI solutions for business users.",
+    image: "DK",
+    linkedin: "#"
+  }
+];
+
+export const companyInfo = {
+  mission: "Building AI that enhances human capability",
+  founded: "2022",
+  headquarters: "San Francisco, CA",
+  teamSize: "25+",
+  funding: "Series A",
+  values: [
+    {
+      title: "Human-Centered AI",
+      description: "Technology that amplifies human potential rather than replacing it."
+    },
+    {
+      title: "Practical Innovation",
+      description: "Real solutions for real business problems, not technology for its own sake."
+    },
+    {
+      title: "Transparent Partnership",
+      description: "Clear communication and honest guidance in every client relationship."
+    }
   ]
 };
 
@@ -94,31 +125,91 @@ export const contactInfo = {
   email: "info@nova-ai.com", 
   phone: "+1 (555) AI-NOVA",
   phoneNumber: "+1 (555) 245-6682",
-  location: "Global AI Solutions",
+  location: "San Francisco, CA",
+  address: "123 Innovation Drive, San Francisco, CA 94107",
   socialMedia: {
     linkedin: "https://linkedin.com/company/nova-ai",
     twitter: "https://twitter.com/nova_ai"
+  },
+  responseTime: "Response within 24 hours"
+};
+
+// Service details for Services page
+export const serviceDetails = {
+  social: {
+    title: "Social Media Management",
+    subtitle: "Intelligent automation for social media success",
+    overview: "Our AI-powered social media management platform handles content creation, scheduling, engagement, and analytics across all major platforms. Built for businesses that want professional social media presence without the manual overhead.",
+    howItWorks: [
+      {
+        step: 1,
+        title: "Content Strategy",
+        description: "AI analyzes your brand, audience, and industry to create a tailored content strategy."
+      },
+      {
+        step: 2,
+        title: "Automated Creation",
+        description: "Generate high-quality posts, captions, and visual content optimized for each platform."
+      },
+      {
+        step: 3,
+        title: "Smart Scheduling",
+        description: "Post at optimal times based on audience activity and engagement patterns."
+      },
+      {
+        step: 4,
+        title: "Performance Optimization",
+        description: "Continuous learning and adjustment based on performance metrics and feedback."
+      }
+    ],
+    results: [
+      { metric: "127%", label: "Average engagement increase" },
+      { metric: "15hrs", label: "Time saved per week" },
+      { metric: "5+", label: "Platforms managed" },
+      { metric: "24/7", label: "Monitoring and response" }
+    ]
+  },
+  voice: {
+    title: "AI Voice Agents", 
+    subtitle: "Intelligent voice automation for customer engagement",
+    overview: "Advanced AI voice agents that handle customer service, lead qualification, and sales calls with natural conversation flow. Integrates seamlessly with existing CRM and business systems.",
+    howItWorks: [
+      {
+        step: 1,
+        title: "System Integration",
+        description: "Connect with your CRM, calendar, and business systems for seamless data flow."
+      },
+      {
+        step: 2,
+        title: "Conversation Training",
+        description: "AI learns your business context, products, and customer service protocols."
+      },
+      {
+        step: 3,
+        title: "Intelligent Routing",
+        description: "Smart call handling, escalation, and routing based on conversation context."
+      },
+      {
+        step: 4,
+        title: "Continuous Learning",
+        description: "Performance improvement through conversation analysis and feedback loops."
+      }
+    ],
+    results: [
+      { metric: "2,847", label: "Calls handled weekly" },
+      { metric: "95%", label: "Customer satisfaction" },
+      { metric: "0.3s", label: "Average response time" },
+      { metric: "68%", label: "Lead qualification rate" }
+    ]
   }
 };
 
-// Loading messages with personality
+// Loading messages - Professional tone
 export const loadingMessages = [
-  "Teaching AI to be less robotic...",
-  "Optimizing neural pathways...", 
-  "Caffeinating the algorithms...",
-  "Training AI to understand sarcasm...",
-  "Installing personality module...",
-  "Debugging the humans..."
+  "Initializing neural networks...",
+  "Optimizing AI performance...", 
+  "Loading business intelligence...",
+  "Preparing automation systems...",
+  "Calibrating voice recognition...",
+  "Finalizing system setup..."
 ];
-
-// Performance metrics - specific, not generic
-export const realMetrics = {
-  contentCreationTime: "4 minutes (down from 4 hours)",
-  callsHandledLastWeek: "2,847",
-  avgEngagementIncrease: "127%",
-  appointmentBookingRate: "68%",
-  customerSatisfaction: "95%",
-  responseTime: "0.3 seconds",
-  languagesSupported: 12,
-  coffeeBreaksTaken: 0
-};
