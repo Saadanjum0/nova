@@ -1,17 +1,19 @@
 import React from "react";
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
-import ServicesSection from "../components/ServicesSection";
-import ContactSection from "../components/ContactSection";
+import ServicesOverview from "../components/ServicesOverview";
+import SocialProof from "../components/SocialProof";
+import CTASection from "../components/CTASection";
 import Footer from "../components/Footer";
 
 const HomePage = () => {
   return (
-    <div className="dark-container">
+    <div className="dark-container page-transition">
       <Header />
       <HeroSection />
-      <ServicesSection />
-      <ContactSection />
+      <ServicesOverview />
+      <SocialProof />
+      <CTASection />
       <Footer />
     </div>
   );
