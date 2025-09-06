@@ -6,6 +6,10 @@ import { CheckCircle, ArrowRight, Target, Zap, BarChart3, Phone } from "lucide-r
 
 const ServicesPage = () => {
   useEffect(() => {
+    document.title = "AI Services - NOVA AI | Professional AI Automation Solutions";
+    document.querySelector('meta[name="description"]').setAttribute("content", 
+      "Explore NOVA AI's professional AI automation services: Social Media Management and AI Voice Agents. Transform your business operations with intelligent automation solutions."
+    );
     window.scrollTo(0, 0);
   }, []);
 
