@@ -42,23 +42,23 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h4 className="heading-3 text-white mb-4">Services</h4>
+              <h4 className="heading-3 text-text-primary mb-4">What We Actually Do</h4>
               <ul className="space-y-2">
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">Social Media Automation</a></li>
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">AI Voice Agents (Inbound)</a></li>
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">AI Voice Agents (Outbound)</a></li>
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">Custom AI Solutions</a></li>
+                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Social Media (Without the Headaches)</a></li>
+                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">AI That Answers Your Phone</a></li>
+                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">AI That Makes Your Phone Calls</a></li>
+                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Custom AI (If You're Fancy)</a></li>
               </ul>
             </div>
 
             {/* Company */}
             <div>
-              <h4 className="heading-3 text-white mb-4">Company</h4>
+              <h4 className="heading-3 text-text-primary mb-4">The Human Stuff</h4>
               <ul className="space-y-2">
-                <li><a href="/about" className="body-small text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                <li><a href="/contact" className="body-small text-gray-400 hover:text-white transition-colors">Contact</a></li>
-                <li><a href="/careers" className="body-small text-gray-400 hover:text-white transition-colors">Careers</a></li>
-                <li><a href="/blog" className="body-small text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                <li><a href="/about" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">About Us (We're Real People)</a></li>
+                <li><a href="/contact" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Contact (Humans Answer)</a></li>
+                <li><a href="/careers" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Careers (We're Hiring)</a></li>
+                <li><a href="/blog" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Blog (Useful Stuff)</a></li>
               </ul>
             </div>
 
