@@ -55,10 +55,10 @@ const Footer = () => {
             <div>
               <h4 className="heading-3 text-white mb-4">Company</h4>
               <ul className="space-y-2">
-                <li><a href="/about" className="body-small text-gray-400 hover:text-white transition-colors">About Us</li>
-                <li><a href="/contact" className="body-small text-gray-400 hover:text-white transition-colors">Contact</li>
-                <li><a href="/careers" className="body-small text-gray-400 hover:text-white transition-colors">Careers</li>
-                <li><a href="/blog" className="body-small text-gray-400 hover:text-white transition-colors">Blog</li>
+                <li><a href="/about" className="body-small text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                <li><a href="/contact" className="body-small text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                <li><a href="/careers" className="body-small text-gray-400 hover:text-white transition-colors">Careers</a></li>
+                <li><a href="/blog" className="body-small text-gray-400 hover:text-white transition-colors">Blog</a></li>
               </ul>
             </div>
 
