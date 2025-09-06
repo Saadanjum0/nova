@@ -44,10 +44,10 @@ const Footer = () => {
             <div>
               <h4 className="heading-3 text-white mb-4">Services</h4>
               <ul className="space-y-2">
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">Social Media Automation</li>
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">AI Voice Agents (Inbound)</li>
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">AI Voice Agents (Outbound)</li>
-                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">Custom AI Solutions</li>
+                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">Social Media Automation</a></li>
+                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">AI Voice Agents (Inbound)</a></li>
+                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">AI Voice Agents (Outbound)</a></li>
+                <li><a href="/services" className="body-small text-gray-400 hover:text-white transition-colors">Custom AI Solutions</a></li>
               </ul>
             </div>
 
