@@ -1,10 +1,10 @@
 import React from "react";
 import { contactInfo } from "../mock/data";
-import { Mail, Phone, ExternalLink } from "lucide-react";
+import { Mail, Phone, ExternalLink, Coffee, Heart } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-black border-t border-gray-800">
+    <footer className="bg-bg-primary border-t border-border-subtle">
       <div className="dark-full-container">
         <div className="max-w-6xl mx-auto py-16">
           
@@ -17,13 +17,13 @@ const Footer = () => {
                 alt="NOVA AI" 
                 className="h-10"
               />
-              <p className="body-small text-gray-400 max-w-xs">
-                Transforming businesses with cutting-edge AI solutions. The future of intelligent automation starts here.
+              <p className="body-small text-text-muted max-w-xs leading-relaxed">
+                We build AI that doesn't suck. Seriously. No buzzwords, no "revolutionary breakthroughs"—just AI that actually helps your business grow.
               </p>
               <div className="flex space-x-4">
                 <a 
                   href={contactInfo.socialMedia.linkedin}
-                  className="text-gray-400 hover:text-brand-primary transition-colors"
+                  className="text-text-muted hover:text-brand-primary transition-colors duration-300"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -31,7 +31,7 @@ const Footer = () => {
                 </a>
                 <a 
                   href={contactInfo.socialMedia.twitter}
-                  className="text-gray-400 hover:text-brand-primary transition-colors"
+                  className="text-text-muted hover:text-brand-primary transition-colors duration-300"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
