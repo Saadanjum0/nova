@@ -15,6 +15,10 @@ const AboutPage = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
+    document.title = "About NOVA AI | Professional AI Solutions Company";
+    document.querySelector('meta[name="description"]').setAttribute("content", 
+      "Learn about NOVA AI's mission to build AI that enhances human capability. Meet our leadership team and discover our values in professional AI automation solutions."
+    );
     window.scrollTo(0, 0);
   }, []);
 
