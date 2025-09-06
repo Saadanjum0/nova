@@ -66,26 +66,31 @@ const HeroSection = () => {
               </div>
             </div>
 
-            {/* Right 3D Content - Neural Network */}
+            {/* Right 3D Content - Neural Network ONLY */}
             <div className="flex justify-center items-center relative">
               {!isLoaded && (
-                <div className="absolute inset-0 flex items-center justify-center">
+                <div className="absolute inset-0 flex items-center justify-center z-10">
                   <div className="text-text-muted text-center">
                     <div className="loading-professional">Loading neural network</div>
                   </div>
                 </div>
               )}
               
-              <div className="w-full max-w-[650px] h-[650px] relative overflow-visible">
+              <div className="spline-container w-full max-w-[650px] h-[650px] md:max-w-[650px] md:h-[650px] relative overflow-visible">
                 <Spline 
                   scene="https://prod.spline.design/NbVmy6DPLhY-5Lvg/scene.splinecode"
                   className="w-full h-full"
                   onLoad={() => setIsLoaded(true)}
+                  style={{
+                    width: '100%',
+                    height: '100%',
+                    touchAction: 'auto' // Enable touch interactions
+                  }}
                 />
               </div>
 
-              {/* Performance indicator */}
-              <div className="absolute -bottom-6 -left-6 bg-bg-secondary border border-border-subtle p-4">
+              {/* Neural Activity indicator */}
+              <div className="absolute -bottom-6 -left-6 bg-bg-secondary border border-border-subtle p-4 hidden md:block">
                 <div className="text-xs text-text-muted uppercase tracking-wider">Neural Activity</div>
                 <div className="text-brand-primary font-semibold text-lg">98.7%</div>
               </div>
