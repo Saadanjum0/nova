@@ -1,6 +1,7 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { contactInfo } from "../mock/data";
-import { Mail, Phone, ExternalLink, Coffee, Heart } from "lucide-react";
+import { Mail, Phone, ExternalLink, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
@@ -18,7 +19,8 @@ const Footer = () => {
                 className="h-10"
               />
               <p className="body-small text-text-muted max-w-xs leading-relaxed">
-                We build AI that doesn't suck. Seriously. No buzzwords, no "revolutionary breakthroughs"—just AI that actually helps your business grow.
+                Building AI that enhances human capability. Intelligent automation 
+                solutions for modern businesses.
               </p>
               <div className="flex space-x-4">
                 <a 
@@ -42,29 +44,85 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h4 className="heading-3 text-text-primary mb-4">What We Actually Do</h4>
+              <h4 className="heading-3 text-text-primary mb-4">Services</h4>
               <ul className="space-y-2">
-                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Social Media (Without the Headaches)</a></li>
-                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">AI That Answers Your Phone</a></li>
-                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">AI That Makes Your Phone Calls</a></li>
-                <li><a href="/services" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Custom AI (If You're Fancy)</a></li>
+                <li>
+                  <Link 
+                    to="/services" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    Social Media Management
+                  </Link>
+                </li>
+                <li>
+                  <Link 
+                    to="/services" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    AI Voice Agents
+                  </Link>
+                </li>
+                <li>
+                  <Link 
+                    to="/services" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    Business Automation
+                  </Link>
+                </li>
+                <li>
+                  <Link 
+                    to="/about#contact" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    Custom Solutions
+                  </Link>
+                </li>
               </ul>
             </div>
 
             {/* Company */}
             <div>
-              <h4 className="heading-3 text-text-primary mb-4">The Human Stuff</h4>
+              <h4 className="heading-3 text-text-primary mb-4">Company</h4>
               <ul className="space-y-2">
-                <li><a href="/about" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">About Us (We're Real People)</a></li>
-                <li><a href="/contact" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Contact (Humans Answer)</a></li>
-                <li><a href="/careers" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Careers (We're Hiring)</a></li>
-                <li><a href="/blog" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Blog (Useful Stuff)</a></li>
+                <li>
+                  <Link 
+                    to="/about" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    About Us
+                  </Link>
+                </li>
+                <li>
+                  <Link 
+                    to="/about#contact" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    Contact
+                  </Link>
+                </li>
+                <li>
+                  <a 
+                    href="/careers" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    Careers
+                  </a>
+                </li>
+                <li>
+                  <a 
+                    href="/blog" 
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
+                  >
+                    Blog
+                  </a>
+                </li>
               </ul>
             </div>
 
             {/* Contact */}
             <div>
-              <h4 className="heading-3 text-text-primary mb-4">Reach Out</h4>
+              <h4 className="heading-3 text-text-primary mb-4">Contact</h4>
               <div className="space-y-3">
                 <div className="flex items-center space-x-3">
                   <Mail size={16} className="text-brand-primary flex-shrink-0" />
@@ -84,30 +142,28 @@ const Footer = () => {
                     {contactInfo.phone}
                   </a>
                 </div>
-                <div className="flex items-center space-x-3 pt-2">
-                  <Coffee size={16} className="text-brand-primary flex-shrink-0" />
+                <div className="flex items-center space-x-3">
+                  <MapPin size={16} className="text-brand-primary flex-shrink-0" />
                   <span className="body-small text-text-muted">
-                    Average response: 4 hours
+                    {contactInfo.location}
                   </span>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Bottom Bar - With personality */}
+          {/* Bottom Bar */}
           <div className="pt-8 border-t border-border-subtle flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <div className="flex items-center space-x-2">
-              <p className="body-small text-text-muted">
-                © 2024 NOVA AI. Made with
-              </p>
-              <Heart size={14} className="text-brand-primary" />
-              <p className="body-small text-text-muted">
-                and lots of coffee.
-              </p>
-            </div>
+            <p className="body-small text-text-muted">
+              © 2024 NOVA AI. All rights reserved.
+            </p>
             <div className="flex space-x-6">
-              <a href="/privacy" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Privacy (We Don't Sell Your Data)</a>
-              <a href="/terms" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Terms (Actually Readable)</a>
+              <a href="/privacy" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">
+                Privacy Policy
+              </a>
+              <a href="/terms" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">
+                Terms of Service
+              </a>
             </div>
           </div>
         </div>
