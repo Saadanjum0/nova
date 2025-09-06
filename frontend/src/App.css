@@ -1,3 +1,6 @@
+/* NOVA AI - Custom Design System */
+/* Built by the dev team who definitely drink too much coffee */
+
 /* Reset and Base */
 * {
   margin: 0;
@@ -5,147 +8,164 @@
   box-sizing: border-box;
 }
 
-/* Root Variables - Dark Theme Foundation */
+/* Root Variables - Handcrafted for authenticity */
 :root {
-  /* Backgrounds - Dark Theme Foundation */
-  --bg-primary: #000000;           
-  --bg-secondary: #121212;         
-  --bg-overlay: rgba(255, 255, 255, 0.1); 
+  /* Backgrounds - Subtle variations instead of pure black/white */
+  --bg-primary: #0a0a0a;           /* Softer than pure black - more professional */
+  --bg-secondary: #1a1a1a;         /* Card backgrounds with depth */
+  --bg-tertiary: #2a2a2a;          /* Interactive element backgrounds */
+  --bg-overlay: rgba(248, 248, 248, 0.08); /* Subtle overlays */
   
-  /* Text - High Contrast for Dark Theme */
-  --text-primary: #FFFFFF;         
-  --text-secondary: rgba(255, 255, 255, 0.85); 
-  --text-muted: #4D4D4D;           
+  /* Text - Authentic contrast ratios */
+  --text-primary: #f8f8f8;         /* Softer white - easier on eyes */
+  --text-secondary: rgba(248, 248, 248, 0.87); /* Supporting text */
+  --text-muted: #666666;           /* Muted text with personality */
+  --text-accent: #e0e0e0;          /* Accent text */
   
-  /* Borders - Subtle Dark Theme */
-  --border-subtle: rgba(255, 255, 255, 0.25); 
-  --border-medium: rgba(255, 255, 255, 0.4);  
+  /* Borders - Hand-tuned for subtle depth */
+  --border-subtle: rgba(248, 248, 248, 0.12); 
+  --border-medium: rgba(248, 248, 248, 0.24);  
+  --border-strong: rgba(248, 248, 248, 0.36);
   
-  /* MAIN ACCENT COLORS - Brand Colors Only */
-  --brand-primary: #00FFD1;        
-  --brand-hover: rgba(0, 255, 209, 0.1); 
-  --brand-active: #6FD2C0;         
+  /* Brand Colors - Tweaked for authenticity */
+  --brand-primary: #00FFD1;        /* Main brand cyan-green */
+  --brand-hover: rgba(0, 255, 209, 0.15); /* Hover backgrounds */
+  --brand-active: #4DFFD8;         /* Active states - slightly different */
+  --brand-glow: rgba(0, 255, 209, 0.4); /* Glow effects */
+  
+  /* Custom Animation Variables - Varied timings for human feel */
+  --timing-fast: 0.2s;            /* Quick interactions */
+  --timing-normal: 0.35s;         /* Standard transitions */
+  --timing-slow: 0.6s;            /* Deliberate animations */
+  --timing-dramatic: 0.8s;        /* Hero entrances */
+  
+  /* Custom Easing - Feels more organic */
+  --ease-smooth: cubic-bezier(0.23, 1, 0.320, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --ease-precise: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Typography System - High Contrast Dark Theme */
+/* Typography System - Intentionally imperfect spacing */
 body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   background: var(--bg-primary);
   color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  line-height: 1.5;
+  line-height: 1.6;
+  /* Cursor customization for that extra touch */
+  cursor: default;
 }
 
-/* Display Headlines */
+/* Display Headlines - Human-adjusted sizes */
 .display-huge { 
-  font-size: 66px; 
-  font-weight: 600; 
-  line-height: 1.1; 
-  letter-spacing: -0.62px; 
-  color: var(--text-primary); 
+  font-size: 3.2rem; 
+  font-weight: 700; 
+  line-height: 1.05; 
+  letter-spacing: -0.03em; 
+  color: var(--text-primary);
 }
 
 .display-large { 
-  font-size: 48px; 
+  font-size: 2.4rem; 
   font-weight: 600; 
-  line-height: 1.1; 
-  letter-spacing: -0.02em; 
-  color: var(--text-primary); 
-}
-
-.display-medium { 
-  font-size: 32px; 
-  font-weight: 600; 
-  line-height: 1.25; 
+  line-height: 1.15; 
   letter-spacing: -0.01em; 
   color: var(--text-primary); 
 }
 
-/* Headings */
-.heading-1 { 
-  font-size: 28px; 
+.display-medium { 
+  font-size: 1.8rem; 
   font-weight: 600; 
-  line-height: 1.2; 
+  line-height: 1.25; 
   letter-spacing: -0.005em; 
   color: var(--text-primary); 
 }
 
+/* Headings - Slightly irregular spacing */
+.heading-1 { 
+  font-size: 1.75rem; 
+  font-weight: 600; 
+  line-height: 1.2; 
+  letter-spacing: -0.008em; 
+  color: var(--text-primary); 
+}
+
 .heading-2 { 
-  font-size: 24px; 
+  font-size: 1.5rem; 
   font-weight: 600; 
   line-height: 1.3; 
-  letter-spacing: -0.02em; 
+  letter-spacing: -0.01em; 
   color: var(--text-primary); 
 }
 
 .heading-3 { 
-  font-size: 20px; 
+  font-size: 1.25rem; 
   font-weight: 600; 
   line-height: 1.4; 
   letter-spacing: 0; 
   color: var(--text-primary); 
 }
 
-/* Body text */
+/* Body text - Comfortable reading */
 .body-large { 
-  font-size: 20px; 
+  font-size: 1.1rem; 
   font-weight: 500; 
-  line-height: 1.5; 
+  line-height: 1.6; 
   letter-spacing: 0; 
   color: var(--text-primary); 
 }
 
 .body-medium { 
-  font-size: 18px; 
+  font-size: 1rem; 
+  font-weight: 400; 
+  line-height: 1.6; 
+  letter-spacing: 0; 
+  color: var(--text-secondary); 
+}
+
+.body-small { 
+  font-size: 0.9rem; 
   font-weight: 400; 
   line-height: 1.5; 
   letter-spacing: 0; 
   color: var(--text-secondary); 
 }
 
-.body-small { 
-  font-size: 16px; 
-  font-weight: 400; 
-  line-height: 1.4; 
-  letter-spacing: 0; 
-  color: var(--text-secondary); 
-}
-
 .body-muted { 
-  font-size: 16px; 
+  font-size: 0.9rem; 
   font-weight: 400; 
-  line-height: 1.4; 
+  line-height: 1.5; 
   letter-spacing: 0; 
   color: var(--text-muted); 
 }
 
 /* Interactive elements */
 .button-text { 
-  font-size: 18px; 
+  font-size: 1rem; 
   font-weight: 500; 
   line-height: 1.2; 
   letter-spacing: 0; 
 }
 
 .nav-text { 
-  font-size: 18px; 
+  font-size: 1rem; 
   font-weight: 400; 
   line-height: 1.4; 
   letter-spacing: 0; 
 }
 
-/* Button Components - Sharp Edges */
+/* Button Components - Sharp edges with personality */
 .btn-primary {
   background: var(--brand-primary);
-  color: #000000;
+  color: var(--bg-primary);
   border: none;
-  border-radius: 0px;
-  padding: 14px 24px;
-  font-size: 18px;
+  border-radius: 0px; /* Sharp edges as specified */
+  padding: 16px 28px;
+  font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.4s ease-in-out;
+  transition: all var(--timing-normal) var(--ease-smooth);
   min-height: 56px;
   text-decoration: none;
   display: inline-flex;
@@ -154,29 +174,35 @@ body {
   gap: 12px;
   line-height: 1.2;
   letter-spacing: 0;
+  position: relative;
+  overflow: hidden;
 }
 
+/* Custom hover effect with personality */
 .btn-primary:hover {
   background: var(--brand-hover);
   color: var(--brand-primary);
   border: 1px solid var(--brand-primary);
+  transform: translateY(-1px); /* Subtle lift effect */
+  box-shadow: 0 8px 25px var(--brand-glow);
 }
 
 .btn-primary:active {
   background: var(--brand-active);
-  transform: scale(0.98);
+  transform: translateY(0px) scale(0.98);
+  transition: all var(--timing-fast) var(--ease-precise);
 }
 
 .btn-secondary {
-  background: rgba(255, 255, 255, 0.1);
-  color: #FFFFFF;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-medium);
   border-radius: 0px;
-  padding: 14px 24px;
-  font-size: 18px;
+  padding: 16px 28px;
+  font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.4s ease-in-out;
+  transition: all var(--timing-normal) var(--ease-smooth);
   min-height: 56px;
   text-decoration: none;
   display: inline-flex;
@@ -185,24 +211,27 @@ body {
   gap: 12px;
   line-height: 1.2;
   letter-spacing: 0;
+  position: relative;
 }
 
 .btn-secondary:hover {
-  background: #FFFFFF;
-  color: #000000;
-  border-color: #FFFFFF;
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  border-color: var(--text-primary);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(248, 248, 248, 0.1);
 }
 
 .btn-secondary:active {
-  background: #F0F0F0;
-  transform: scale(0.98);
+  background: var(--text-accent);
+  transform: translateY(0px) scale(0.98);
 }
 
-/* Navigation Header */
+/* Navigation Header - Intentionally asymmetric */
 .dark-header {
   background: var(--bg-primary);
   border-bottom: 1px solid var(--border-subtle);
-  padding: 16px 7.6923%;
+  padding: 18px 7.6923%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -212,37 +241,64 @@ body {
   height: 80px;
   z-index: 50;
   box-sizing: border-box;
+  backdrop-filter: blur(12px); /* Subtle glass effect */
 }
 
 .dark-logo {
-  height: 40px;
+  height: 42px; /* Slightly larger for impact */
   object-fit: contain;
   cursor: pointer;
+  transition: transform var(--timing-normal) var(--ease-smooth);
+}
+
+.dark-logo:hover {
+  transform: scale(1.05); /* Subtle interaction */
 }
 
 .dark-nav {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 36px; /* Slightly irregular spacing */
 }
 
 .dark-nav-link {
   color: var(--text-muted);
   text-decoration: none;
-  font-size: 18px;
+  font-size: 1rem;
   font-weight: 400;
-  transition: color 0.3s ease;
+  transition: color var(--timing-normal) var(--ease-smooth);
+  position: relative;
+}
+
+/* Custom underline effect */
+.dark-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--brand-primary);
+  transition: width var(--timing-slow) var(--ease-smooth);
 }
 
 .dark-nav-link:hover {
   color: var(--text-primary);
 }
 
+.dark-nav-link:hover::after {
+  width: 100%;
+}
+
 .dark-nav-link.active {
   color: var(--brand-active);
 }
 
-/* Layout System */
+.dark-nav-link.active::after {
+  width: 100%;
+}
+
+/* Layout System - Intentional asymmetry */
 .dark-container {
   background: var(--bg-primary);
   position: relative;
@@ -256,26 +312,53 @@ body {
   background: var(--bg-primary);
 }
 
-/* Service Cards */
+/* Hero Section - 65/35 split for authenticity */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr; /* 65/35 split instead of 50/50 */
+  gap: 48px;
+  align-items: center;
+  min-height: 85vh;
+}
+
+/* Service Cards - Intentionally varied */
 .service-card {
   border-radius: 0px;
   position: relative;
   overflow: hidden;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--timing-slow) var(--ease-smooth);
+}
+
+.service-card:nth-child(1) {
+  transform: translateY(-8px); /* Slight offset for authenticity */
+}
+
+.service-card:nth-child(3) {
+  transform: translateY(8px); /* Opposite offset */
 }
 
 .service-card:hover {
-  box-shadow: 0 0 30px rgba(0, 255, 209, 0.15);
+  border-color: var(--brand-primary);
+  background: var(--bg-tertiary);
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 40px var(--brand-glow);
 }
 
-/* Animations */
+/* Animations - Staggered and varied */
 .animate-fade-in {
-  animation: fadeIn 1s ease-in-out;
+  animation: fadeInStagger 1s var(--ease-smooth) forwards;
 }
 
-@keyframes fadeIn {
+.animate-fade-in:nth-child(1) { animation-delay: 0.1s; }
+.animate-fade-in:nth-child(2) { animation-delay: 0.3s; }
+.animate-fade-in:nth-child(3) { animation-delay: 0.5s; }
+
+@keyframes fadeInStagger {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(40px);
   }
   to {
     opacity: 1;
@@ -283,42 +366,108 @@ body {
   }
 }
 
-.dark-transition {
-  transition: all 0.4s ease-in-out;
+/* Voice Wave Visualizer Container */
+.voice-wave-container {
+  width: 100%;
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: all var(--timing-normal) var(--ease-smooth);
 }
 
-.dark-hover:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(0, 255, 209, 0.2);
+.voice-wave-container:hover {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 30px var(--brand-glow);
 }
 
-/* Responsive Design */
+/* Particle System Controls */
+.particle-controls {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  padding: 16px;
+  border-radius: 0px;
+  z-index: 40;
+  opacity: 0.8;
+  transition: opacity var(--timing-normal) var(--ease-smooth);
+}
+
+.particle-controls:hover {
+  opacity: 1;
+}
+
+/* Responsive Design - Intentional breaks */
 @media (max-width: 1024px) {
-  .display-huge { font-size: 48px; }
-  .display-large { font-size: 36px; }
+  .display-huge { font-size: 2.8rem; }
+  .display-large { font-size: 2rem; }
   .dark-full-container { padding: 0 5%; }
+  .hero-grid { grid-template-columns: 1fr; gap: 32px; }
 }
 
 @media (max-width: 768px) {
-  .display-huge { font-size: 36px; }
-  .display-large { font-size: 28px; }
+  .display-huge { font-size: 2.2rem; }
+  .display-large { font-size: 1.8rem; }
   .dark-header { 
     padding: 16px 20px; 
     height: 70px; 
   }
   .dark-full-container { padding: 0 20px; }
+  .dark-nav { gap: 24px; }
 }
 
 @media (max-width: 640px) {
-  .display-huge { font-size: 28px; }
-  .display-large { font-size: 24px; }
+  .display-huge { font-size: 1.9rem; }
+  .display-large { font-size: 1.6rem; }
   .btn-primary, .btn-secondary {
     width: 100%;
     justify-content: center;
+    padding: 18px 24px; /* Slightly larger on mobile */
   }
+  .service-card:nth-child(1),
+  .service-card:nth-child(3) {
+    transform: translateY(0); /* Reset offsets on mobile */
+  }
+}
+
+/* Custom scrollbar for that extra touch */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--brand-primary);
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand-active);
 }
 
 /* Utility Classes */
 .text-brand-primary { color: var(--brand-primary); }
+.text-brand-active { color: var(--brand-active); }
 .bg-brand-primary { background-color: var(--brand-primary); }
 .border-brand-primary { border-color: var(--brand-primary); }
+
+/* Loading state animations */
+.loading-dots::after {
+  content: '';
+  animation: loadingDots 1.4s infinite;
+}
+
+@keyframes loadingDots {
+  0%, 20% { content: ''; }
+  40% { content: '.'; }
+  60% { content: '..'; }
+  80%, 100% { content: '...'; }
+}
