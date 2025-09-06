@@ -64,13 +64,13 @@ const Footer = () => {
 
             {/* Contact */}
             <div>
-              <h4 className="heading-3 text-white mb-4">Contact</h4>
+              <h4 className="heading-3 text-text-primary mb-4">Reach Out</h4>
               <div className="space-y-3">
                 <div className="flex items-center space-x-3">
                   <Mail size={16} className="text-brand-primary flex-shrink-0" />
                   <a 
                     href={`mailto:${contactInfo.email}`}
-                    className="body-small text-gray-400 hover:text-white transition-colors"
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
                   >
                     {contactInfo.email}
                   </a>
@@ -79,23 +79,35 @@ const Footer = () => {
                   <Phone size={16} className="text-brand-primary flex-shrink-0" />
                   <a 
                     href={`tel:${contactInfo.phoneNumber}`}
-                    className="body-small text-gray-400 hover:text-white transition-colors"
+                    className="body-small text-text-muted hover:text-text-primary transition-colors duration-300"
                   >
                     {contactInfo.phone}
                   </a>
+                </div>
+                <div className="flex items-center space-x-3 pt-2">
+                  <Coffee size={16} className="text-brand-primary flex-shrink-0" />
+                  <span className="body-small text-text-muted">
+                    Average response: 4 hours
+                  </span>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Bottom Bar */}
-          <div className="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="body-small text-gray-400">
-              © 2024 NOVA AI. All rights reserved.
-            </p>
+          {/* Bottom Bar - With personality */}
+          <div className="pt-8 border-t border-border-subtle flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <div className="flex items-center space-x-2">
+              <p className="body-small text-text-muted">
+                © 2024 NOVA AI. Made with
+              </p>
+              <Heart size={14} className="text-brand-primary" />
+              <p className="body-small text-text-muted">
+                and lots of coffee.
+              </p>
+            </div>
             <div className="flex space-x-6">
-              <a href="/privacy" className="body-small text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
-              <a href="/terms" className="body-small text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+              <a href="/privacy" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Privacy (We Don't Sell Your Data)</a>
+              <a href="/terms" className="body-small text-text-muted hover:text-text-primary transition-colors duration-300">Terms (Actually Readable)</a>
             </div>
           </div>
         </div>
